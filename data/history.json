@@ -1339,6 +1339,73 @@
      "headline": "Notion is hiring fast, but we've been silent 90 days before renewal"
     }
    }
+  },
+  {
+   "date": "2026-11-29",
+   "run_at": "2026-11-29T07:59:58.407657-05:00",
+   "summary": "1 critical, 4 on watch, 7 healthy. Start with Brex.",
+   "accounts": {
+    "Datadog": {
+     "score": 55,
+     "status": "Watch",
+     "headline": "Datadog is strong, but renewal is 37 days out, no contact"
+    },
+    "MongoDB": {
+     "score": 78,
+     "status": "Healthy",
+     "headline": "Strong hiring, renewal far off, no red flags"
+    },
+    "Etsy": {
+     "score": 46,
+     "status": "Watch",
+     "headline": "Etsy renewal in 21 days with no contact in 32"
+    },
+    "Peloton": {
+     "score": 63,
+     "status": "Healthy",
+     "headline": "Peloton hiring steadily; 70 days without contact, renewal in 106"
+    },
+    "Oscar Health": {
+     "score": 66,
+     "status": "Healthy",
+     "headline": "Oscar hiring strongly; exec change and Feb renewal need a look"
+    },
+    "Squarespace": {
+     "score": 64,
+     "status": "Watch",
+     "headline": "Hiring rebounding after 19% layoff; no contact in 45 days"
+    },
+    "Ramp": {
+     "score": 75,
+     "status": "Healthy",
+     "headline": "6 new roles posted in the last 7 days"
+    },
+    "Brex": {
+     "score": 42,
+     "status": "Critical",
+     "headline": "Renewal is close and there's been no contact in 65 days"
+    },
+    "Mercury": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No notable changes"
+    },
+    "Betterment": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "Renewal in 52 days"
+    },
+    "Plaid": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No notable changes"
+    },
+    "Notion": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "No contact in 91 days"
+    }
+   }
   }
  ]
 }
