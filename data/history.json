@@ -1473,6 +1473,73 @@
      "headline": "No contact in 92 days"
     }
    }
+  },
+  {
+   "date": "2026-12-01",
+   "run_at": "2026-12-01T09:07:53.983106-05:00",
+   "summary": "2 critical, 3 on watch, 7 healthy. Start with Etsy, Brex.",
+   "accounts": {
+    "Datadog": {
+     "score": 50,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 61 days"
+    },
+    "MongoDB": {
+     "score": 75,
+     "status": "Healthy",
+     "headline": "28 new roles posted in the last 7 days"
+    },
+    "Etsy": {
+     "score": 37,
+     "status": "Critical",
+     "headline": "Renewal is close and there's been no contact in 34 days"
+    },
+    "Peloton": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 72 days"
+    },
+    "Oscar Health": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "Executive or director change filed (8-K Item 5.02)"
+    },
+    "Squarespace": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "No contact in 47 days"
+    },
+    "Ramp": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No notable changes"
+    },
+    "Brex": {
+     "score": 42,
+     "status": "Critical",
+     "headline": "Renewal is close and there's been no contact in 67 days"
+    },
+    "Mercury": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No notable changes"
+    },
+    "Betterment": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "Renewal in 50 days"
+    },
+    "Plaid": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No notable changes"
+    },
+    "Notion": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "No contact in 93 days"
+    }
+   }
   }
  ]
 }
