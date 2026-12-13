@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "run_at": "2026-12-12T00:45:52.179203-05:00",
+ "run_at": "2026-12-12T23:18:19.242938-05:00",
  "records": {
   "Datadog": {
    "company": "Datadog",
@@ -564,7 +564,7 @@
     "cik": "1561550",
     "news_query": "\"Datadog\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "MongoDB": {
    "company": "MongoDB",
@@ -1209,7 +1209,7 @@
     "cik": "1441816",
     "news_query": "\"MongoDB\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Etsy": {
    "company": "Etsy",
@@ -1321,7 +1321,7 @@
     "cik": "1370637",
     "news_query": "\"Etsy\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Peloton": {
    "company": "Peloton",
@@ -1601,7 +1601,7 @@
     "cik": "1639825",
     "news_query": "\"Peloton\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Oscar Health": {
    "company": "Oscar Health",
@@ -1918,7 +1918,7 @@
     "cik": "1568651",
     "news_query": "\"Oscar Health\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Squarespace": {
    "company": "Squarespace",
@@ -2070,7 +2070,7 @@
     "cik": "",
     "news_query": "\"Squarespace\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Ramp": {
    "company": "Ramp",
@@ -2400,7 +2400,7 @@
     "cik": "",
     "news_query": "\"Ramp\" AND (fintech OR finance OR startup)"
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Brex": {
    "company": "Brex",
@@ -2823,7 +2823,7 @@
     "cik": "",
     "news_query": "\"Brex\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Mercury": {
    "company": "Mercury",
@@ -2867,7 +2867,7 @@
     "cik": "",
     "news_query": "\"Mercury\" AND (bank OR banking OR fintech)"
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Betterment": {
    "company": "Betterment",
@@ -3024,7 +3024,7 @@
     "cik": "",
     "news_query": "\"Betterment\""
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Plaid": {
    "company": "Plaid",
@@ -3053,7 +3053,7 @@
     "cik": "",
     "news_query": "\"Plaid\" AND (fintech OR payments OR banking)"
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   },
   "Notion": {
    "company": "Notion",
@@ -3426,7 +3426,7 @@
     "cik": "",
     "news_query": "\"Notion\" AND (software OR AI OR startup)"
    },
-   "checked_at": "2026-12-12T00:45:52.179203-05:00"
+   "checked_at": "2026-12-12T23:18:19.242938-05:00"
   }
  },
  "assessments": {

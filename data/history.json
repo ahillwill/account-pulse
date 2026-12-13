@@ -2146,7 +2146,7 @@
   },
   {
    "date": "2026-12-12",
-   "run_at": "2026-12-12T00:45:52.179203-05:00",
+   "run_at": "2026-12-12T23:18:19.242938-05:00",
    "summary": "2 critical, 6 on watch, 4 healthy. Start with Etsy, Oscar Health.",
    "accounts": {
     "Datadog": {
