@@ -2277,6 +2277,73 @@
      "headline": "No contact in 105 days"
     }
    }
+  },
+  {
+   "date": "2026-12-15",
+   "run_at": "2026-12-15T04:59:00.268994-05:00",
+   "summary": "3 critical, 5 on watch, 4 healthy. Start with Etsy, Oscar Health, Mercury.",
+   "accounts": {
+    "Datadog": {
+     "score": 55,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 75 days"
+    },
+    "MongoDB": {
+     "score": 85,
+     "status": "Healthy",
+     "headline": "2 positive news item(s)"
+    },
+    "Etsy": {
+     "score": 37,
+     "status": "Critical",
+     "headline": "Renewal is close and there's been no contact in 48 days"
+    },
+    "Peloton": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No contact in 86 days"
+    },
+    "Oscar Health": {
+     "score": 40,
+     "status": "Critical",
+     "headline": "Renewal is close and there's been no contact in 41 days"
+    },
+    "Squarespace": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 61 days"
+    },
+    "Ramp": {
+     "score": 80,
+     "status": "Healthy",
+     "headline": "13 new roles posted in the last 7 days"
+    },
+    "Brex": {
+     "score": 50,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 81 days"
+    },
+    "Mercury": {
+     "score": 44,
+     "status": "Critical",
+     "headline": "2 negative news item(s)"
+    },
+    "Betterment": {
+     "score": 45,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 44 days"
+    },
+    "Plaid": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 54 days"
+    },
+    "Notion": {
+     "score": 75,
+     "status": "Healthy",
+     "headline": "No contact in 107 days"
+    }
+   }
   }
  ]
 }
