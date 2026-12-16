@@ -1,12 +1,12 @@
 {
  "date": "2026-12-16",
- "run_at": "2026-12-16T00:52:22.393460-05:00",
+ "run_at": "2026-12-16T15:59:14.627745-05:00",
  "records": {
   "Datadog": {
    "company": "Datadog",
    "jobs": {
     "available": true,
-    "open_roles": 403,
+    "open_roles": 400,
     "role_ids": [
      "1497543",
      "1694375",
@@ -33,7 +33,6 @@
      "6522009",
      "6522720",
      "6522736",
-     "6522747",
      "6523631",
      "6572669",
      "6652564",
@@ -47,6 +46,7 @@
      "6873775",
      "6925405",
      "7003239",
+     "7016097",
      "7055008",
      "7057036",
      "7101117",
@@ -122,7 +122,6 @@
      "7806117",
      "7811662",
      "7857714",
-     "7858788",
      "7904634",
      "7905276",
      "7917340",
@@ -137,7 +136,6 @@
      "8011158",
      "8021535",
      "8026831",
-     "8026835",
      "8028422",
      "8030214",
      "8041182",
@@ -151,8 +149,6 @@
      "8091967",
      "8095826",
      "8096105",
-     "8096181",
-     "8097533",
      "8098863",
      "8098939",
      "8100001",
@@ -214,7 +210,6 @@
      "8234299",
      "8237332",
      "8237641",
-     "8238132",
      "8238455",
      "8238457",
      "8238495",
@@ -244,7 +239,6 @@
      "8261861",
      "8261934",
      "8261937",
-     "8262004",
      "8263113",
      "8263146",
      "8263229",
@@ -261,7 +255,6 @@
      "8282212",
      "8282537",
      "8285486",
-     "8285495",
      "8287316",
      "8288916",
      "8303404",
@@ -356,7 +349,6 @@
      "8429083",
      "8429085",
      "8429089",
-     "8429093",
      "8429524",
      "8429584",
      "8429590",
@@ -392,6 +384,7 @@
      "8456955",
      "8458692",
      "8458694",
+     "8460526",
      "8460719",
      "8462830",
      "8463973",
@@ -404,28 +397,62 @@
      "8473350",
      "8473393",
      "8473449",
+     "8473493",
      "8473578",
      "8474295",
      "8474694",
      "8484543",
+     "8484550",
      "8484994",
      "8485455",
-     "8485523"
+     "8485523",
+     "8487425",
+     "8487835"
     ],
     "has_post_dates": true,
-    "new_7d": 35,
-    "new_30d": 110,
+    "new_7d": 39,
+    "new_30d": 114,
     "recent_roles": [
      {
-      "title": "Commercial Sales Engineer",
-      "location": "Boston, Massachusetts, USA",
-      "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
-      "posted": "2026-12-15"
+      "title": "Field Marketing Manager (EMEA South)",
+      "location": "Madrid, Spain",
+      "url": "https://careers.datadoghq.com/detail/8487425/?gh_jid=8487425",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Sales Development Representative (Africa)",
+      "location": "Dublin, Ireland",
+      "url": "https://careers.datadoghq.com/detail/8484550/?gh_jid=8484550",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Senior Enterprise Customer Success Manager",
+      "location": "Chicago, Illinois, USA; Denver, Colorado, USA",
+      "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Senior Marketing Manager - EMEA Executive Programs",
+      "location": "London, United Kingdom",
+      "url": "https://careers.datadoghq.com/detail/8473493/?gh_jid=8473493",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Senior Sales Engineer - Majors (Germany)",
+      "location": "Germany, Remote",
+      "url": "https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835",
+      "posted": "2026-12-16"
      },
      {
       "title": "Commercial Sales Engineer",
       "location": "Dublin, Ireland",
       "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
+      "posted": "2026-12-15"
+     },
+     {
+      "title": "Commercial Sales Engineer",
+      "location": "Boston, Massachusetts, USA",
+      "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
       "posted": "2026-12-15"
      },
      {
@@ -475,42 +502,12 @@
       "location": "Jakarta, Indonesia",
       "url": "https://careers.datadoghq.com/detail/8473578/?gh_jid=8473578",
       "posted": "2026-12-14"
-     },
-     {
-      "title": "Director, Enterprise Sales (France)",
-      "location": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/8429065/?gh_jid=8429065",
-      "posted": "2026-12-11"
-     },
-     {
-      "title": "Director, Enterprise Sales (GCC)",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://careers.datadoghq.com/detail/8429083/?gh_jid=8429083",
-      "posted": "2026-12-11"
-     },
-     {
-      "title": "Director, Enterprise Sales (Germany)",
-      "location": "Germany, Remote",
-      "url": "https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546",
-      "posted": "2026-12-11"
-     },
-     {
-      "title": "Director, Enterprise Sales (Italy)",
-      "location": "Rome, Italy",
-      "url": "https://careers.datadoghq.com/detail/8429681/?gh_jid=8429681",
-      "posted": "2026-12-11"
-     },
-     {
-      "title": "Director, Enterprise Sales (Nordics)",
-      "location": "Stockholm, Sweden",
-      "url": "https://careers.datadoghq.com/detail/8429093/?gh_jid=8429093",
-      "posted": "2026-12-11"
      }
     ],
     "prev_open_roles": 399,
-    "change_pct": 1.0,
-    "new_since_last": 9,
-    "closed_since_last": 5
+    "change_pct": 0.3,
+    "new_since_last": 15,
+    "closed_since_last": 14
    },
    "news": {
     "available": true,
@@ -555,13 +552,13 @@
     "cik": "1561550",
     "news_query": "\"Datadog\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "MongoDB": {
    "company": "MongoDB",
    "jobs": {
     "available": true,
-    "open_roles": 451,
+    "open_roles": 450,
     "role_ids": [
      "5607962",
      "6530934",
@@ -728,13 +725,11 @@
      "8206794",
      "8207806",
      "8208074",
-     "8209134",
      "8213746",
      "8213748",
      "8221290",
      "8221293",
      "8221355",
-     "8224590",
      "8229636",
      "8229703",
      "8230043",
@@ -777,7 +772,6 @@
      "8279464",
      "8281527",
      "8286403",
-     "8286509",
      "8300245",
      "8300391",
      "8300746",
@@ -906,7 +900,6 @@
      "8406130",
      "8406812",
      "8406857",
-     "8406987",
      "8411524",
      "8411720",
      "8411768",
@@ -954,6 +947,7 @@
      "8443438",
      "8443961",
      "8445058",
+     "8446335",
      "8446433",
      "8447081",
      "8447084",
@@ -961,7 +955,6 @@
      "8447621",
      "8455619",
      "8456634",
-     "8456753",
      "8456801",
      "8456862",
      "8457293",
@@ -977,7 +970,6 @@
      "8462946",
      "8462947",
      "8462950",
-     "8462952",
      "8462953",
      "8462991",
      "8462996",
@@ -1004,6 +996,7 @@
      "8473189",
      "8473572",
      "8473744",
+     "8474780",
      "8476006",
      "8476133",
      "8477445",
@@ -1013,12 +1006,45 @@
      "8484559",
      "8486834",
      "8487283",
-     "8487846"
+     "8487846",
+     "8488379",
+     "8490743",
+     "8491171"
     ],
     "has_post_dates": true,
-    "new_7d": 51,
-    "new_30d": 175,
+    "new_7d": 55,
+    "new_30d": 177,
     "recent_roles": [
+     {
+      "title": "Business Operations Analyst",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8488379",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Enterprise Account Executive, Growth",
+      "location": "Seoul",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8490743",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Manager, Solutions Architecture",
+      "location": "Denver; Los Angeles; Seattle",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8474780",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Senior Engagement Manager",
+      "location": "Bengaluru",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8491171",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Senior Solutions Architect (Search and AI Specialist)",
+      "location": "California",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446335",
+      "posted": "2026-12-16"
+     },
      {
       "title": "Commercial Account Manager",
       "location": "Dublin, Ireland",
@@ -1078,42 +1104,12 @@
       "location": "Melbourne",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8476133",
       "posted": "2026-12-14"
-     },
-     {
-      "title": "Senior Solutions Architect",
-      "location": "Mumbai",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8476006",
-      "posted": "2026-12-14"
-     },
-     {
-      "title": "Senior Solutions Architect",
-      "location": "Bengaluru",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
-      "posted": "2026-12-14"
-     },
-     {
-      "title": "Senior Solutions Architect",
-      "location": "Columbus",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8457293",
-      "posted": "2026-12-14"
-     },
-     {
-      "title": "Senior Solutions Architect (Search & AI)",
-      "location": "Barcelona",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8456801",
-      "posted": "2026-12-14"
-     },
-     {
-      "title": "Senior Solutions Architect (Thai Speaking)",
-      "location": "Malaysia",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8486834",
-      "posted": "2026-12-14"
      }
     ],
     "prev_open_roles": 450,
-    "change_pct": 0.2,
-    "new_since_last": 9,
-    "closed_since_last": 8
+    "change_pct": 0.0,
+    "new_since_last": 14,
+    "closed_since_last": 14
    },
    "news": {
     "available": true,
@@ -1180,7 +1176,7 @@
     "cik": "1441816",
     "news_query": "\"MongoDB\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Etsy": {
    "company": "Etsy",
@@ -1292,13 +1288,13 @@
     "cik": "1370637",
     "news_query": "\"Etsy\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Peloton": {
    "company": "Peloton",
    "jobs": {
     "available": true,
-    "open_roles": 50,
+    "open_roles": 46,
     "role_ids": [
      "7290826",
      "7718331",
@@ -1325,8 +1321,6 @@
      "8328338",
      "8328426",
      "8384619",
-     "8384770",
-     "8393496",
      "8399933",
      "8399937",
      "8399952",
@@ -1347,13 +1341,11 @@
      "8435279",
      "8438780",
      "8438788",
-     "8464641",
-     "8474085",
-     "8474131"
+     "8464641"
     ],
     "has_post_dates": true,
-    "new_7d": 6,
-    "new_30d": 26,
+    "new_7d": 4,
+    "new_30d": 23,
     "recent_roles": [
      {
       "title": "Manager, Global Production Scheduling",
@@ -1368,21 +1360,9 @@
       "posted": "2026-12-11"
      },
      {
-      "title": "Hardware Test Technician",
+      "title": "Senior Hardware Test Technician",
       "location": "Woodinville, Washington",
       "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399952",
-      "posted": "2026-12-10"
-     },
-     {
-      "title": "Join Team Peloton: Orlando Hiring Event!",
-      "location": "Orlando, Florida",
-      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8474085",
-      "posted": "2026-12-10"
-     },
-     {
-      "title": "Join Team Peloton: Tysons Corner Hiring Event!",
-      "location": "Tysons, Virginia",
-      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8474131",
       "posted": "2026-12-10"
      },
      {
@@ -1444,12 +1424,24 @@
       "location": "Santa Clara, California",
       "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8435274",
       "posted": "2026-12-02"
+     },
+     {
+      "title": "Marketing Data Scientist",
+      "location": "New York, New York",
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015",
+      "posted": "2026-12-02"
+     },
+     {
+      "title": "Associate Production Director",
+      "location": "New York, New York",
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414009",
+      "posted": "2026-11-30"
      }
     ],
     "prev_open_roles": 50,
-    "change_pct": 0.0,
+    "change_pct": -8.0,
     "new_since_last": 1,
-    "closed_since_last": 1
+    "closed_since_last": 5
    },
    "news": {
     "available": true,
@@ -1572,7 +1564,7 @@
     "cik": "1639825",
     "news_query": "\"Peloton\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Oscar Health": {
    "company": "Oscar Health",
@@ -1618,7 +1610,6 @@
      "8212115",
      "8232510",
      "8233063",
-     "8237780",
      "8241463",
      "8241543",
      "8245236",
@@ -1650,6 +1641,7 @@
      "8319419",
      "8319428",
      "8324403",
+     "8326122",
      "8329391",
      "8330840",
      "8334493",
@@ -1737,14 +1729,14 @@
      "8470894",
      "8471130",
      "8484122",
+     "8484128",
+     "8484130",
      "8484136",
-     "8484226",
-     "8484227",
-     "8484228",
-     "8484229",
      "8486388",
      "8486394",
-     "8490229"
+     "8490229",
+     "8495777",
+     "8495810"
     ],
     "has_post_dates": true,
     "new_7d": 13,
@@ -1752,14 +1744,38 @@
     "recent_roles": [
      {
       "title": "Associate, Configuration Process Improvement",
-      "location": "Tempe, Arizona, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8490229",
-      "posted": "2026-12-15"
+      "location": "Atlanta, Georgia, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8495810",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Associate, Configuration Process Improvement",
+      "location": "Dallas, Texas, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8495777",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Manager, Talent Development",
+      "location": "New York, New York, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484128",
+      "posted": "2026-12-16"
+     },
+     {
+      "title": "Senior Operations Specialist - People Team",
+      "location": "New York, New York, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484130",
+      "posted": "2026-12-16"
      },
      {
       "title": "Associate, Configuration Process Improvement",
       "location": "New York, New York, United States",
       "url": "https://oscarhealth.com/careers/jobs?gh_jid=8471130",
+      "posted": "2026-12-15"
+     },
+     {
+      "title": "Associate, Configuration Process Improvement",
+      "location": "Tempe, Arizona, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8490229",
       "posted": "2026-12-15"
      },
      {
@@ -1776,39 +1792,15 @@
      },
      {
       "title": "Account Executive",
-      "location": "Dallas, Texas, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8486388",
-      "posted": "2026-12-14"
-     },
-     {
-      "title": "Account Executive",
       "location": "Iowa, United States",
       "url": "https://oscarhealth.com/careers/jobs?gh_jid=8486394",
       "posted": "2026-12-14"
      },
      {
-      "title": "Customer Service Representative",
-      "location": "Florida, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484227",
-      "posted": "2026-12-13"
-     },
-     {
-      "title": "Customer Service Representative",
-      "location": "Texas, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484229",
-      "posted": "2026-12-13"
-     },
-     {
-      "title": "Customer Service Representative",
-      "location": "Georgia, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484228",
-      "posted": "2026-12-13"
-     },
-     {
-      "title": "Customer Service Representative",
-      "location": "Arizona, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484226",
-      "posted": "2026-12-13"
+      "title": "Account Executive",
+      "location": "Dallas, Texas, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8486388",
+      "posted": "2026-12-14"
      },
      {
       "title": "Associate, Risk Adjustment Auditor",
@@ -1843,8 +1835,8 @@
     ],
     "prev_open_roles": 165,
     "change_pct": 0.0,
-    "new_since_last": 5,
-    "closed_since_last": 5
+    "new_since_last": 10,
+    "closed_since_last": 10
    },
    "news": {
     "available": true,
@@ -1890,7 +1882,7 @@
     "cik": "1568651",
     "news_query": "\"Oscar Health\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Squarespace": {
    "company": "Squarespace",
@@ -1910,7 +1902,6 @@
      "8356156",
      "8372277",
      "8378691",
-     "8392750",
      "8392753",
      "8402025",
      "8406769",
@@ -1921,12 +1912,19 @@
      "8463355",
      "8463359",
      "8463363",
-     "8472759"
+     "8472759",
+     "8494016"
     ],
     "has_post_dates": true,
-    "new_7d": 3,
+    "new_7d": 4,
     "new_30d": 15,
     "recent_roles": [
+     {
+      "title": "Staff Software Engineer, Backend (Communications Platform)",
+      "location": "New York City",
+      "url": "http://www.squarespace.com/about/careers?gh_jid=8494016",
+      "posted": "2026-12-16"
+     },
      {
       "title": "Senior Product Manager, Email & Partner Products",
       "location": "New York City",
@@ -2006,12 +2004,6 @@
       "posted": "2026-11-18"
      },
      {
-      "title": "Staff Software Engineer, Backend (Communications Platform)",
-      "location": "New York City",
-      "url": "http://www.squarespace.com/about/careers?gh_jid=8392750",
-      "posted": "2026-11-16"
-     },
-     {
       "title": "Staff Software Engineer, Revenue Systems",
       "location": "New York City",
       "url": "http://www.squarespace.com/about/careers?gh_jid=8392753",
@@ -2020,8 +2012,8 @@
     ],
     "prev_open_roles": 24,
     "change_pct": 0.0,
-    "new_since_last": 0,
-    "closed_since_last": 0
+    "new_since_last": 1,
+    "closed_since_last": 1
    },
    "news": {
     "available": true,
@@ -2052,13 +2044,13 @@
     "cik": "",
     "news_query": "\"Squarespace\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Ramp": {
    "company": "Ramp",
    "jobs": {
     "available": true,
-    "open_roles": 185,
+    "open_roles": 184,
     "role_ids": [
      "002f8b24-d4b3-4840-abd2-e558ecb64a5d",
      "0378cc97-de79-42f9-8401-d301c678f4d7",
@@ -2110,6 +2102,7 @@
      "539c56a8-0664-4149-b5ce-9b90d5cf01ac",
      "55bd9ab4-8edc-4493-b577-4277ad2f9ae6",
      "574f46a4-42b2-46be-ba5c-de07c5e173c5",
+     "59d37975-3e84-4d55-adb7-11dccf97ad88",
      "5decb4c1-dcc0-495b-a7d3-24df50b3fee9",
      "60d6aef5-b60d-4163-82b7-00bad89c6d3f",
      "60ed4fac-3833-4495-9b0f-75e6dfe4b36c",
@@ -2168,7 +2161,6 @@
      "96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
      "971abc99-f20b-43f0-91d6-90bcbfa2c8d9",
      "97898101-f97b-47c8-a991-267afc517ae5",
-     "9bdecd09-5a15-47d1-83bc-21cf86a54d02",
      "9ef1c3f4-c5bb-46ae-b03c-3f79205e1102",
      "a11f7720-f3a8-4e86-9cc6-562bb11420b2",
      "a13ae586-f4cb-4385-8822-c42b9b54ed74",
@@ -2193,7 +2185,6 @@
      "b5bd9c30-4bc3-435e-aec1-43405474d317",
      "b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
      "b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
-     "b66be397-240b-41a6-9b05-493299b270a9",
      "b7514711-8a29-4bd2-a97a-967be14e336f",
      "b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
      "b87e898f-8d8b-447d-b3d5-9073ccf7d109",
@@ -2247,9 +2238,15 @@
      "fe280d10-4258-420a-b0bb-0dc9021bd803"
     ],
     "has_post_dates": true,
-    "new_7d": 10,
-    "new_30d": 50,
+    "new_7d": 11,
+    "new_30d": 51,
     "recent_roles": [
+     {
+      "title": "Sales Development Representative | New Grad",
+      "location": "New York, NY (HQ)",
+      "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+      "posted": "2026-12-16"
+     },
      {
       "title": "Senior Strategic Events Manager",
       "location": "New York, NY (HQ)",
@@ -2293,7 +2290,7 @@
       "posted": "2026-12-11"
      },
      {
-      "title": "Senior Scaled Customer Activation Manager | Canada",
+      "title": "Scaled Customer Activation Manager | Canada",
       "location": "Toronto, ON",
       "url": "https://jobs.ashbyhq.com/ramp/70958953-f10f-4dba-a606-80a10f80a8f6",
       "posted": "2026-12-10"
@@ -2333,22 +2330,23 @@
       "location": "New York, NY (HQ)",
       "url": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
       "posted": "2026-12-08"
-     },
-     {
-      "title": "Program Manager, Fraud Operations",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/ramp/20e8c294-5cbb-45b4-ad1d-61adb804c516",
-      "posted": "2026-12-08"
      }
     ],
     "prev_open_roles": 187,
-    "change_pct": -1.1,
-    "new_since_last": 2,
-    "closed_since_last": 4
+    "change_pct": -1.6,
+    "new_since_last": 3,
+    "closed_since_last": 6
    },
    "news": {
     "available": true,
     "articles": [
+     {
+      "title": "Stellar taps Chipper Cash to expand crypto payments in Ghan",
+      "source": "Crypto News",
+      "url": "https://crypto.news/stellar-chipper-cash-ghana-crypto-payments/",
+      "published": "2026-12-15",
+      "tone": "neutral"
+     },
      {
       "title": "Vinod Khosla wants to hire this 23-year-old who used AI to do the work of a 10-person team: Indian-American billionaire praises her for building own AI marketing team using Claude Code",
       "source": "The Economic Times",
@@ -2382,20 +2380,19 @@
     "cik": "",
     "news_query": "\"Ramp\" AND (fintech OR finance OR startup)"
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Brex": {
    "company": "Brex",
    "jobs": {
     "available": true,
-    "open_roles": 273,
+    "open_roles": 272,
     "role_ids": [
      "8152870002",
      "8152938002",
      "8152963002",
      "8153310002",
      "8308368002",
-     "8402259002",
      "8428989002",
      "8430182002",
      "8430196002",
@@ -2676,8 +2673,8 @@
      },
      {
       "title": "Account Executive, Mid Market",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8983539002?gh_jid=8983539002",
+      "location": "New York, New York, United States",
+      "url": "https://www.brex.com/careers/8987132002?gh_jid=8987132002",
       "posted": "2026-12-15"
      },
      {
@@ -2688,15 +2685,9 @@
      },
      {
       "title": "Account Executive, Mid Market",
-      "location": "New York, New York, United States",
-      "url": "https://www.brex.com/careers/8987132002?gh_jid=8987132002",
-      "posted": "2026-12-15"
-     },
-     {
-      "title": "Head of Small Business & Startup Sales",
       "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8984568002?gh_jid=8984568002",
-      "posted": "2026-12-13"
+      "url": "https://www.brex.com/careers/8983539002?gh_jid=8983539002",
+      "posted": "2026-12-15"
      },
      {
       "title": "Head of Small Business & Startup Sales",
@@ -2711,16 +2702,10 @@
       "posted": "2026-12-13"
      },
      {
-      "title": "Commissions Analyst",
-      "location": "Vancouver, British Columbia, Canada",
-      "url": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
-      "posted": "2026-12-11"
-     },
-     {
-      "title": "Commissions Analyst",
-      "location": "New York, New York, United States",
-      "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
-      "posted": "2026-12-11"
+      "title": "Head of Small Business & Startup Sales",
+      "location": "San Francisco, California, United States",
+      "url": "https://www.brex.com/careers/8984568002?gh_jid=8984568002",
+      "posted": "2026-12-13"
      },
      {
       "title": "Commissions Analyst",
@@ -2732,6 +2717,18 @@
       "title": "Commissions Analyst",
       "location": "Seattle, Washington, United States",
       "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+      "posted": "2026-12-11"
+     },
+     {
+      "title": "Commissions Analyst",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
+      "posted": "2026-12-11"
+     },
+     {
+      "title": "Commissions Analyst",
+      "location": "New York, New York, United States",
+      "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
       "posted": "2026-12-11"
      },
      {
@@ -2760,9 +2757,9 @@
      }
     ],
     "prev_open_roles": 280,
-    "change_pct": -2.5,
+    "change_pct": -2.9,
     "new_since_last": 5,
-    "closed_since_last": 12
+    "closed_since_last": 13
    },
    "news": {
     "available": true,
@@ -2793,7 +2790,7 @@
     "cik": "",
     "news_query": "\"Brex\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Mercury": {
    "company": "Mercury",
@@ -2830,7 +2827,7 @@
     "cik": "",
     "news_query": "\"Mercury\" AND (bank OR banking OR fintech)"
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Betterment": {
    "company": "Betterment",
@@ -2987,7 +2984,7 @@
     "cik": "",
     "news_query": "\"Betterment\""
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Plaid": {
    "company": "Plaid",
@@ -3016,7 +3013,7 @@
     "cik": "",
     "news_query": "\"Plaid\" AND (fintech OR payments OR banking)"
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   },
   "Notion": {
    "company": "Notion",
@@ -3386,7 +3383,7 @@
     "cik": "",
     "news_query": "\"Notion\" AND (software OR AI OR startup)"
    },
-   "checked_at": "2026-12-16T00:52:22.393460-05:00"
+   "checked_at": "2026-12-16T15:59:14.627745-05:00"
   }
  },
  "assessments": {
@@ -3394,14 +3391,14 @@
    "status": "Watch",
    "health_score": 55,
    "headline": "Renewal is close and there's been no contact in 76 days",
-   "reason": "Also: Renewal in 20 days; 35 new roles posted in the last 7 days; 1 positive news item(s).",
+   "reason": "Also: Renewal in 20 days; 39 new roles posted in the last 7 days; 1 positive news item(s).",
    "next_action": "Schedule a check-in and confirm nothing has changed on their side.",
    "risks": [
     "Renewal is close and there's been no contact in 76 days",
     "Renewal in 20 days"
    ],
    "opportunities": [
-    "35 new roles posted in the last 7 days",
+    "39 new roles posted in the last 7 days",
     "1 positive news item(s)"
    ],
    "overrode_rules": false,
@@ -3411,12 +3408,12 @@
   "MongoDB": {
    "status": "Healthy",
    "health_score": 80,
-   "headline": "51 new roles posted in the last 7 days",
+   "headline": "55 new roles posted in the last 7 days",
    "reason": "Also: 1 positive news item(s).",
    "next_action": "Use the growth signals to propose an expansion conversation.",
    "risks": [],
    "opportunities": [
-    "51 new roles posted in the last 7 days",
+    "55 new roles posted in the last 7 days",
     "1 positive news item(s)"
    ],
    "overrode_rules": false,
@@ -3441,15 +3438,14 @@
   },
   "Peloton": {
    "status": "Healthy",
-   "health_score": 70,
+   "health_score": 65,
    "headline": "No contact in 87 days",
-   "reason": "Also: 6 new roles posted in the last 7 days; 1 positive news item(s).",
+   "reason": "Also: 1 positive news item(s).",
    "next_action": "Use the growth signals to propose an expansion conversation.",
    "risks": [
     "No contact in 87 days"
    ],
    "opportunities": [
-    "6 new roles posted in the last 7 days",
     "1 positive news item(s)"
    ],
    "overrode_rules": false,
@@ -3491,12 +3487,12 @@
   "Ramp": {
    "status": "Healthy",
    "health_score": 80,
-   "headline": "10 new roles posted in the last 7 days",
+   "headline": "11 new roles posted in the last 7 days",
    "reason": "Also: 1 positive news item(s).",
    "next_action": "Use the growth signals to propose an expansion conversation.",
    "risks": [],
    "opportunities": [
-    "10 new roles posted in the last 7 days",
+    "11 new roles posted in the last 7 days",
     "1 positive news item(s)"
    ],
    "overrode_rules": false,

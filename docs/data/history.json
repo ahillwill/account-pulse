@@ -2347,7 +2347,7 @@
   },
   {
    "date": "2026-12-16",
-   "run_at": "2026-12-16T00:52:22.393460-05:00",
+   "run_at": "2026-12-16T15:59:14.627745-05:00",
    "summary": "2 critical, 6 on watch, 4 healthy. Start with Etsy, Oscar Health.",
    "accounts": {
     "Datadog": {
@@ -2358,7 +2358,7 @@
     "MongoDB": {
      "score": 80,
      "status": "Healthy",
-     "headline": "51 new roles posted in the last 7 days"
+     "headline": "55 new roles posted in the last 7 days"
     },
     "Etsy": {
      "score": 37,
@@ -2366,7 +2366,7 @@
      "headline": "Renewal is close and there's been no contact in 49 days"
     },
     "Peloton": {
-     "score": 70,
+     "score": 65,
      "status": "Healthy",
      "headline": "No contact in 87 days"
     },
@@ -2383,7 +2383,7 @@
     "Ramp": {
      "score": 80,
      "status": "Healthy",
-     "headline": "10 new roles posted in the last 7 days"
+     "headline": "11 new roles posted in the last 7 days"
     },
     "Brex": {
      "score": 50,
