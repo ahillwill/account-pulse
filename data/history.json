@@ -3282,6 +3282,73 @@
      "headline": "No contact in 121 days"
     }
    }
+  },
+  {
+   "date": "2026-12-30",
+   "run_at": "2026-12-30T18:41:41.270698-05:00",
+   "summary": "0 critical, 9 on watch, 3 healthy. No accounts need urgent attention today.",
+   "accounts": {
+    "Datadog": {
+     "score": 45,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 90 days"
+    },
+    "MongoDB": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "No contact in 58 days"
+    },
+    "Etsy": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 63 days"
+    },
+    "Peloton": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "No contact in 101 days"
+    },
+    "Oscar Health": {
+     "score": 50,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 56 days"
+    },
+    "Squarespace": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 76 days"
+    },
+    "Ramp": {
+     "score": 70,
+     "status": "Healthy",
+     "headline": "No contact in 54 days"
+    },
+    "Brex": {
+     "score": 50,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 96 days"
+    },
+    "Mercury": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 61 days"
+    },
+    "Betterment": {
+     "score": 45,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 59 days"
+    },
+    "Plaid": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 69 days"
+    },
+    "Notion": {
+     "score": 45,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 122 days"
+    }
+   }
   }
  ]
 }
