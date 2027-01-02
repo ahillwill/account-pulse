@@ -3483,6 +3483,73 @@
      "headline": "Renewal is close and there's been no contact in 124 days"
     }
    }
+  },
+  {
+   "date": "2027-01-02",
+   "run_at": "2027-01-02T13:14:48.389501-05:00",
+   "summary": "1 critical, 10 on watch, 1 healthy. Start with Datadog.",
+   "accounts": {
+    "Datadog": {
+     "score": 20,
+     "status": "Critical",
+     "headline": "Serious news: Zapier, Datadog, and Foxit breaches put keys to other systems at r"
+    },
+    "MongoDB": {
+     "score": 65,
+     "status": "Healthy",
+     "headline": "No contact in 61 days"
+    },
+    "Etsy": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 66 days"
+    },
+    "Peloton": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 104 days"
+    },
+    "Oscar Health": {
+     "score": 50,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 59 days"
+    },
+    "Squarespace": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 79 days"
+    },
+    "Ramp": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 57 days"
+    },
+    "Brex": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 99 days"
+    },
+    "Mercury": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 64 days"
+    },
+    "Betterment": {
+     "score": 45,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 62 days"
+    },
+    "Plaid": {
+     "score": 60,
+     "status": "Watch",
+     "headline": "No contact in 72 days"
+    },
+    "Notion": {
+     "score": 45,
+     "status": "Watch",
+     "headline": "Renewal is close and there's been no contact in 125 days"
+    }
+   }
   }
  ]
 }
